@@ -1,5 +1,5 @@
 --[[
-	RARE UI LIBRARY  —  v1.0.0 AI Generated
+	RARE UI LIBRARY  —  v1.0.0
 	A single-file, dependency-free Roblox UI library with a dark neon-purple
 	aesthetic. Designed for script hubs / executor menus but works anywhere
 	a LocalScript can run.
@@ -473,7 +473,7 @@ function Rare:CreateWindow(config)
 		Size = UDim2.new(1, 0, 1, -8),
 		Position = UDim2.new(0, 0, 0, 8),
 		CanvasSize = UDim2.new(0, 0, 0, 0),
-		AutomaticCanvasSize = Enum.AutomaticCanvasSize.Y,
+		AutomaticCanvasSize = Enum.AutomaticSize.Y,
 		ScrollBarThickness = 2,
 		ScrollBarImageColor3 = Rare.Theme.Accent,
 		BorderSizePixel = 0,
@@ -553,7 +553,7 @@ function Rare_CreateTab(Window, Name, Icon)
 		BackgroundTransparency = 1,
 		Size = UDim2.new(1, 0, 1, 0),
 		CanvasSize = UDim2.new(0, 0, 0, 0),
-		AutomaticCanvasSize = Enum.AutomaticCanvasSize.Y,
+		AutomaticCanvasSize = Enum.AutomaticSize.Y,
 		ScrollBarThickness = 3,
 		ScrollBarImageColor3 = Rare.Theme.Accent,
 		BorderSizePixel = 0,
